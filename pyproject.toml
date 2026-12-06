@@ -1,0 +1,10 @@
+[project]
+name = 'cronlint-cli'
+version = '0.1.0'
+description = 'Lint crontab files for invalid fields and overlapping schedules.'
+authors = [{ name = 'Owen Sutton' }]
+requires-python = '>=3.10'
+dependencies = []
+
+[project.scripts]
+cronlint = 'cronlint.cli:main'
